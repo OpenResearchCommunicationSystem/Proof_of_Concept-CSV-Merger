@@ -1,3 +1,5 @@
+# [-> Click Here for CSV Consolidator Concept Demo <-](https://openresearchcommunicationsystem.github.io/Proof_of_Concept-CSV-Mergers/)
+
 # CSV Consolidator
 
 A standalone, single-file HTML tool for merging multiple CSV files into one deduplicated dataset. No installation, no internet, no dependencies — just open the file in a browser.
