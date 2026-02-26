@@ -1,4 +1,4 @@
-# [-> Click Here for CSV Consolidator Concept Demo <-](https://openresearchcommunicationsystem.github.io/Proof_of_Concept-CSV-Mergers/)
+# [-> Click Here for CSV Consolidator Concept Demo <-](https://openresearchcommunicationsystem.github.io/Proof_of_Concept-CSV-Merger/)
 
 # CSV Consolidator
 
